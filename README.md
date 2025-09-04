@@ -45,16 +45,3 @@ A partir de su lista de comprobación, se ha desarrollado una serie de \*\*prueb
 \- Git y GitHub
 
 
-
-\## 🚀 Cómo ejecutar el proyecto
-
-
-
-1\. Clona el repositorio:
-
-&nbsp;  ```bash
-
-&nbsp;  git clone https://github.com/tu\_usuario/tu\_repositorio.git
-
-&nbsp;  cd tu\_repositorio
-
